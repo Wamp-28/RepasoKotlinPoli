@@ -167,13 +167,35 @@ fun main() {
             println("OPERACION DIVISION")
         }
         else -> println("operacion no existe")
+        }
+*/
+
+
+    // CICLOS
+
+    /*
+    for(i in 1 .. 100 ){
+        println(i)
+    }
+*/
+
+    /*
+    for(i in 1 .. 100 step 3 ){
+        println(i)
+    }
+*/
+/*
+    for(i in 100 downTo  1 step 2 ){
+        println(i)
+    }
 */
 
 
 
 
 
-    }
+
+
 
 
 
