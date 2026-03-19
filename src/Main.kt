@@ -37,4 +37,40 @@ fun main() {
 */
 
 
+    // variables de tipo explicito
+
+    println("VARIABLES DE TIPO EXPLICITO")
+
+    var numero1: Int = 45
+    var numero2: Int = 36
+
+    var decimal1: Double = 23.5
+
+    var caracterer: Char = 'a'
+
+    println("LA VARIABLE ENTERA ES: ${numero1}")
+    println("LA VARIABLE DECIMAL ES: ${decimal1}")
+    println("LA VARIABLE CARACTER ES: ${caracterer}")
+
+
+    var suma = numero1+numero2
+    var resta = numero1-numero2
+    var multi = numero1*numero2
+    var div = numero1/numero2
+
+    println("LA SUMA ES: ${suma}")
+    println("LA RESTA ES: ${resta}")
+    println("LA MULTIPLICACION ES: ${multi}")
+    println("LA DIVISION ES: ${div}")
+
+
+
+
+
+
+
+
+
+
+
 }
