@@ -37,6 +37,7 @@ fun main() {
 */
 
 
+    /*
     // variables de tipo explicito
 
     println("VARIABLES DE TIPO EXPLICITO")
@@ -62,10 +63,38 @@ fun main() {
     println("LA RESTA ES: ${resta}")
     println("LA MULTIPLICACION ES: ${multi}")
     println("LA DIVISION ES: ${div}")
+*/
 
+    /*
+    println("""
+        
+        opcion 1
+        opcion 2
+        opcion 3
+        opcion 4
+        
+    """.trimIndent())
 
+    // CONVERSIONES TIPOS DE DATOS
 
+    var total = "10"
 
+    var convertir  = total.toInt()*20
+
+    println("valor convertido ${convertir}")
+
+    // INGRESAN DATOS POR TECLADO
+
+    println("INGRESE EL PRIMER VALOR ENTERO")
+    var n1 = readln().toInt()
+
+    println("INGRESE EL SEGUNDO VALOR ENTERO")
+    var n2 = readln().toInt()
+
+    var suma = n1+n2
+
+    println("LA SUMA ENTRE ${n1} y ${n2} ES: ${suma}")
+*/
 
 
 
