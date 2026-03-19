@@ -136,6 +136,46 @@ fun main() {
     }
 */
 
+    // WHEN  -> Match - Switch
+/*
+    println(""""
+        INGRESE UNA OPCION
+        1. SUMA
+        2. RESTA
+        3. MULTIPLICACION
+        4. DIVISION
+        """".trimMargin())
+
+    var op = readln().toInt()
+
+    when (op){
+        1 -> {
+            println("VAMOS A HACER UNA SUMA")
+            println("OPERACION SUMA")
+
+        }
+        2 -> {
+            println("VAMOS A HACER UNA RESTA")
+            println("OPERACION RESTA")
+        }
+        3->{
+            println("VAMOS A HACER UNA MULTIPLICACION")
+            println("OPERACION MULTIPLICACION")
+        }
+        4 ->{
+            println("VAMOS A HACER UNA DIVISION")
+            println("OPERACION DIVISION")
+        }
+        else -> println("operacion no existe")
+*/
+
+
+
+
+
+    }
+
+
 
 
 
