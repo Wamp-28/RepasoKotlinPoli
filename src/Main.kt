@@ -96,7 +96,45 @@ fun main() {
     println("LA SUMA ENTRE ${n1} y ${n2} ES: ${suma}")
 */
 
+    // ESTRUCTURAS
 
+    // CONDICIONALES IF - ELSE
+
+    /*
+
+    if(condicion){
+        Instruccion V
+    }else{
+    Instruccion F
+    }
+
+     */
+
+    /*
+    println("INGRESE SU EDAD")
+    var edad = readln().toInt()
+
+    if(edad >= 18){
+        println("ERES MAYOR DE EDAD")
+
+    }else{
+        println("ERES MENOR DE EDAD")
+    }
+*/
+    /*
+    println("INGRESE UN NUMERO ENTERO")
+    var numero = readln().toInt()
+
+    if (numero > 0) {
+        println("NUMERO ES POSITIVO")
+
+    } else if (numero < 0) {
+        println("NUMERO ES NEGATIVO")
+
+    } else {
+        println("NUMERO ES NEUTRO")
+    }
+*/
 
 
 
